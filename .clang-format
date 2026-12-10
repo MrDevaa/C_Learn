@@ -1,0 +1,10 @@
+# Formatage automatique : clang-format -i fichier.c
+# (ou "Format Document" dans VS Code : Shift+Alt+F)
+BasedOnStyle: LLVM
+IndentWidth: 4
+ColumnLimit: 100
+BreakBeforeBraces: Linux
+AllowShortFunctionsOnASingleLine: None
+AllowShortIfStatementsOnASingleLine: Never
+PointerAlignment: Right
+SortIncludes: true
