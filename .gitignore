@@ -1,0 +1,24 @@
+# Dossier de compilation (tout ce qui est généré)
+build/
+
+# Fichiers objets et exécutables
+*.o
+*.obj
+*.exe
+*.out
+a.out
+
+# Fichiers de debug
+*.pdb
+*.ilk
+*.dSYM/
+
+# Données générées par les programmes
+*.dat
+contacts.csv
+
+# Éditeurs / OS
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
